@@ -24,6 +24,10 @@
 
 **CIRCUIT DIAGRAM:**
 
+<img width="676" height="1129" alt="image" src="https://github.com/user-attachments/assets/2461a80d-99f3-42e9-895d-9cf392166a2e" />
+
+<img width="739" height="1163" alt="image" src="https://github.com/user-attachments/assets/a405fabe-6a57-460c-b7fe-566af0709e83" />
+
 
 <img width="711" height="1201" alt="image" src="https://github.com/user-attachments/assets/c17d8111-d11b-4947-975d-efb334625ad9" />
 
